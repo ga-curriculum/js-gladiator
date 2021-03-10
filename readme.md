@@ -3,9 +3,11 @@
 The Emperor has commissioned you to build a Gladiator Arena. You will do so
 using your knowledge of object-oriented Javascript and ES6 classes.
 
-All of your Javascript code will be written in `gladiator.js` and `arena.js`.
-You can test your code by opening `index.html` in the browser and interacting
-with the console.
+Feel free to work on this in a [Node repl](https://repl.it/@marcwright/gladiator-1#index.js). 
+
+To submit this homework, please [create an issue in this repo and submit your repl link like the screenshot below.](https://git.generalassemb.ly/java-interapt/js-gladiator/issues/new)
+
+![](https://i.imgur.com/N46tiyc.png)
 
 ## Part 1: The Gladiator
 
