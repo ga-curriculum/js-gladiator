@@ -3,7 +3,9 @@
 The Emperor has commissioned you to build a Gladiator Arena. You will do so
 using your knowledge of object-oriented Javascript and ES6 classes.
 
-To submit this homework, please [create an pull request in this repo and submit your repl link like the screenshot below.](https://git.generalassemb.ly/java-interapt-11-8/js-gladiator/pulls/new)
+To submit this homework, please [create an pull request in this repo.](https://git.generalassemb.ly/java-interapt-11-8/js-gladiator/pulls/new)
+
+🔴       Be sure to commit upon completion of _each_ part (including the bonus). 
 
 ## Part 1: The Gladiator
 
