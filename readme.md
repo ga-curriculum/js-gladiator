@@ -106,4 +106,4 @@ console.log(colosseum.gladiators); // => [max]
 - Before a losing gladiator is eliminated, the user should be prompted to put
   their thumbs up or down. If user votes down, the losing gladiator is removed.
   If the user votes up, the gladiator stays in the arena and his opponent is
-  removed. (Life isn't fair). Hint: look up the `prompt()` method.
+  removed. (Life isn't fair). <br>**Hint:** look up the `prompt()` method.
