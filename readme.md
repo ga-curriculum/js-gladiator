@@ -3,11 +3,7 @@
 The Emperor has commissioned you to build a Gladiator Arena. You will do so
 using your knowledge of object-oriented Javascript and ES6 classes.
 
-Feel free to work on this in a [Node repl](https://repl.it/@marcwright/gladiator-1#index.js). 
-
-To submit this homework, please [create an issue in this repo and submit your repl link like the screenshot below.](https://git.generalassemb.ly/java-interapt/js-gladiator/issues/new)
-
-![](https://i.imgur.com/N46tiyc.png)
+To submit this homework, please [create an pull request in this repo and submit your repl link like the screenshot below.](https://git.generalassemb.ly/java-interapt/js-gladiator/pulls/new)
 
 ## Part 1: The Gladiator
 
@@ -25,12 +21,12 @@ console.log(max.weapon); // "Trident"
 ```
 
 ### Bonus
+**_Note:_** Complete Part 2 before starting the Bonus
 
 Make it so that you cannot assign a Gladiator an invalid weapon (i.e., anything
 aside from Spear, Club or Trident. That means running code like
 `new Gladiator("Jesse", "Taco")` would throw an error
 
-**_Note:_** Complete Part 2 before starting the Bonus
 
 ## Part 2: The Arena
 
